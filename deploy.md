@@ -10,7 +10,6 @@
 2. **Set Environment Variables**
    Create a `.env` file:
    ```env
-   OPENAI_API_KEY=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
    PORT=5000
    ```
 
